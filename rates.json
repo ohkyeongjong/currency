@@ -1,14 +1,14 @@
 {
  "base": "USD",
  "source": "from_er_api",
- "fetchedAt": 1795975476,
- "sourceUpdatedAt": 1795910551,
+ "fetchedAt": 1796020818,
+ "sourceUpdatedAt": 1795996952,
  "rates": {
   "USD": 1,
-  "EUR": 0.913638,
-  "JPY": 159.51762,
-  "CNY": 6.674992,
-  "KRW": 1335.523444,
-  "TRY": 50.793836
+  "EUR": 0.914315,
+  "JPY": 159.541396,
+  "CNY": 6.663913,
+  "KRW": 1334.281525,
+  "TRY": 50.794201
  }
 }
