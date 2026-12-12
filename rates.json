@@ -1,7 +1,7 @@
 {
  "base": "USD",
  "source": "from_er_api",
- "fetchedAt": 1797058048,
+ "fetchedAt": 1797099491,
  "sourceUpdatedAt": 1797033752,
  "rates": {
   "USD": 1,
